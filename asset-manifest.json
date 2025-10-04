@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/Updated-portfolio/static/css/main.dcb9419e.css",
+    "main.js": "/Updated-portfolio/static/js/main.6ce2f7f8.js",
+    "static/media/color-sharp.png": "/Updated-portfolio/static/media/color-sharp.bea361cfef80fefc2d1e.png",
+    "static/media/color-sharp2.png": "/Updated-portfolio/static/media/color-sharp2.c87586c6c2f549cb4aa6.png",
+    "static/media/bakery3.jpg": "/Updated-portfolio/static/media/bakery3.0d7e138b9f4e289bded9.jpg",
+    "static/media/com.jpg": "/Updated-portfolio/static/media/com.f33f563d2b4784f86914.jpg",
+    "static/media/fashion 6.jpg": "/Updated-portfolio/static/media/fashion 6.d1aad36b507ae9d80ac8.jpg",
+    "static/media/dentistap.jpg": "/Updated-portfolio/static/media/dentistap.e4570db0514c376eac45.jpg",
+    "static/media/banner-bg.png": "/Updated-portfolio/static/media/banner-bg.cc1273af450504afe755.png",
+    "static/media/CentraNo2-Bold.ttf": "/Updated-portfolio/static/media/CentraNo2-Bold.2faff7f7d3fc92a2fcd9.ttf",
+    "static/media/CentraNo2-Medium.ttf": "/Updated-portfolio/static/media/CentraNo2-Medium.f94be5b326d78bb32b95.ttf",
+    "static/media/CentraNo2-Book.ttf": "/Updated-portfolio/static/media/CentraNo2-Book.2b143fa4b734a3584043.ttf",
+    "static/media/oonll (1).png": "/Updated-portfolio/static/media/oonll (1).5b598f0c51fa469f7713.png",
+    "static/media/project-img34.png": "/Updated-portfolio/static/media/project-img34.a3ee0f7bbacdd1a8b455.png",
+    "static/media/footer-bg.png": "/Updated-portfolio/static/media/footer-bg.7bd67c0f73571d0acc02.png",
+    "static/media/Launching-amico.svg": "/Updated-portfolio/static/media/Launching-amico.aa219f9f92e3e2387962bcb20e2f2255.svg",
+    "static/media/contact-img.svg": "/Updated-portfolio/static/media/contact-img.87eac2b29352fa01abb2f9510ef6ac7e.svg",
+    "static/media/github.png": "/Updated-portfolio/static/media/github.85f6b0d264d7a140a974.png",
+    "static/media/uuu (1).jpg": "/Updated-portfolio/static/media/uuu (1).98af52844ab20878973e.jpg",
+    "static/media/logo2.png": "/Updated-portfolio/static/media/logo2.eadb045572392c27c204.png",
+    "static/media/revicons.eot": "/Updated-portfolio/static/media/revicons.a77de540a38981833f9e.eot",
+    "static/media/revicons.ttf": "/Updated-portfolio/static/media/revicons.57fd05d4ae650374c8de.ttf",
+    "static/media/logo.svg": "/Updated-portfolio/static/media/logo.e7f7aa086dab7b7f04bc0c3ca0d47251.svg",
+    "static/media/revicons.woff": "/Updated-portfolio/static/media/revicons.e8746a624ed098489406.woff",
+    "static/media/meter2.svg": "/Updated-portfolio/static/media/meter2.1b8f416eccd1ee162218b8528a1c5cdc.svg",
+    "static/media/meter1.svg": "/Updated-portfolio/static/media/meter1.c4085ff859afbd8488e9da47d4953850.svg",
+    "static/media/meter3.svg": "/Updated-portfolio/static/media/meter3.2201f7e4df22bc4b08180210474f28cc.svg",
+    "index.html": "/Updated-portfolio/index.html",
+    "static/media/nav-icon1.svg": "/Updated-portfolio/static/media/nav-icon1.721d5414c26365f117e71d46b6641cb2.svg",
+    "main.dcb9419e.css.map": "/Updated-portfolio/static/css/main.dcb9419e.css.map",
+    "main.6ce2f7f8.js.map": "/Updated-portfolio/static/js/main.6ce2f7f8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dcb9419e.css",
+    "static/js/main.6ce2f7f8.js"
+  ]
+}
